@@ -1,3 +1,4 @@
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
@@ -20,12 +21,15 @@ If you are developing a production application, we recommend using TypeScript wi
 This version stores users, blood requests, donor responses, and activity logs in MongoDB instead of browser localStorage.
 
 ### 1. Create MongoDB Atlas database
+
 Create a free MongoDB Atlas cluster and copy its connection string.
 
 ### 2. Configure the server
+
 Inside `server/`, copy `.env.example` to `.env` and set `MONGODB_URI` to your Atlas connection string.
 
 ### 3. Install and run the backend
+
 ```bash
 cd server
 npm install
@@ -33,11 +37,14 @@ npm start
 ```
 
 The API runs on `http://localhost:4000` and creates the default admin automatically:
+
 - Login ID: `admin`
 - Password: `admin123`
 
 ### 4. Run the React frontend
+
 Open another terminal at the project root:
+
 ```bash
 npm install
 npm run dev
@@ -46,4 +53,5 @@ npm run dev
 Open the Vite URL shown in the terminal, normally `http://localhost:5173`.
 
 ### Important
+
 Do not commit `server/.env` to GitHub. It contains your database credentials.
